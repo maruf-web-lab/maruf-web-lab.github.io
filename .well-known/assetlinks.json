@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.maruf_web_lab.twa",
-    "sha256_cert_fingerprints": ["B0:59:D4:44:35:C9:38:33:BF:8D:01:DE:D0:20:22:78:3C:DF:52:94:9E:65:F3:ED:15:0B:BB:A7:39:F5:31:BE"]
+    "sha256_cert_fingerprints": ["48:29:A9:D2:22:C4:E4:F8:18:85:DA:28:36:76:9B:47:9A:0B:EF:6C:D5:46:D1:F9:D2:F5:67:AA:7A:4C:46:5F"]
   }
 }]
